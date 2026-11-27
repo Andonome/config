@@ -528,7 +528,9 @@
     \textbf{Travel} & \textbf{Weight} & \textbf{Cost} \\\hline
 
     \ifodd\value{diceNo}
-      \marketItem{Cart}{13}{13}
+      \marketItem{Cart
+        (items in cart count as one third \glsfmttext{weight})
+      }{13}{13}
       \marketItem[cp]{Rushlights}{0}{1}
     \else
       \setcounter{Strength}{\value{r6}}
