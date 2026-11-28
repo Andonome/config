@@ -130,15 +130,37 @@
       And \composeHumanName\ is happy to buy any \gls{ingredient} for \mkPrice{7}.
     }%
   \or% 4
-    \appto{\baileyback}{%
-      \noindent
-      \begin{minipage}{\linewidth}
-      \begin{boxtext}
-        In the dark, two little lights pass quietly between houses; two young people have crept out to meet each other in secret, and everyone in \baileyname\ pretends not to hear them.
-      \end{boxtext}
-      \end{minipage}
-      \bigbreak
-    }%
+    \ifodd\value{r3c}
+      \appto{\baileyback}{%
+        \noindent
+        \begin{minipage}{\linewidth}
+        \begin{boxtext}
+          Half a dozen \glspl{gDigger} arrive, first thing in the morning;
+          they heard that \glspl{dryadsKiss} and \glspl{bedshroom} grow near \baileyname.
+          But the farmers accuse them of abandoning their duties, and refuse to sell them any food.
+
+          \begin{quotation}
+            What good are \glspl{guard} if they don't defend traders?
+          \end{quotation}
+        \end{boxtext}
+        The \glspl{gDigger} ask the troupe to buy food from the farmers, and give it to them in secret.
+
+        \humanthief
+        That afternoon, trader \currentName\ arrives, angry that he had to travel alone.
+        He will buy any \glspl{ingredient} for \mkPrice{3}.
+        \end{minipage}
+      }%
+    \else
+      \appto{\baileyback}{%
+        \noindent
+        \begin{minipage}{\linewidth}
+        \begin{boxtext}
+          In the dark, two little lights pass quietly between houses; two young people have crept out to meet each other in secret, and everyone in \baileyname\ pretends not to hear them.
+        \end{boxtext}
+        \end{minipage}
+        \bigbreak
+      }%
+    \fi
   \or% 5
     \appto{\baileyback}{%
       The next afternoon, bandits arrive at \baileyname, with \pgls{woodspy} corpse, claiming to be \glspl{guard}.
