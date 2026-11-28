@@ -207,7 +207,11 @@
     \or%
       discussing which lamb's leg to break as a sacrifice to the forest%
     \else%
-      throwing horseshoes over sticks%
+      \ifodd\value{fenestraYear}%
+        mending bee-keeping suits made of wicker%
+      \else%
+       debating why the nearby bee-hive suddenly changed its drone% 
+      \fi%
     \fi%
   \or%
     \ifcase\value{r6}%
@@ -229,6 +233,8 @@
       stuffing chickens%
     \or%
       drinking cider together%
+    \or%
+      throwing horseshoes over sticks%
     \else%
       debating whether or not a trader is still alive, or busy%
     \fi%
