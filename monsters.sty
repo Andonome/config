@@ -1349,11 +1349,11 @@
   \fi%
   \ifodd\value{r3}, long ears\fi%
   }% Description
-  {\ifodd\value{r3} scratches \else rubs \fi \ifodd\value{r2} eyeballs \else chest\fi}% Mannerism
-  {\ifcase\value{r3} to find somewhere {\ifnum\thetemperature=0 warm \else to sleep \fi}\or to eat snails\else to collect rocks\fi}% Wants
+  {\ifodd\value{r3c} scratches \else rubs \fi \ifodd\value{r2} eyeballs \else chest\fi}% Mannerism
+  {\ifcase\value{r0t3} to find somewhere {\ifnum\thetemperature=0 warm \else to sleep \fi}\or to eat snails\else to collect rocks\fi}% Wants
   ]{
   \Person{#1}%
-    {{r3}{r2b}{rn1t2}}% BODY
+    {{r3c}{r2b}{rn1t2}}% BODY
     {{rn1t0}{rn3t3}{rn4tn1}}% MIND
     {%
       \addtocounter{Strength}{-3}
