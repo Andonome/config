@@ -780,17 +780,22 @@
   \end{markettable}
 }
 
-\newcommand\baileyWeaver{
+\newcommand\baileyWeaver{%
+  \assignHumanName[\marketWeaver]
+
   \begin{markettable}[\glsentrysymbol{sable}]% Symbol
   {Lcc}% Table
-  {\composeHumanName\ the \Glsfmttext{weaver}}% Header
-  {\ifodd\value{r3}\relax\else Today is a good day to dye.\fi}% Quote
+  {\marketWeaver\ the \Glsfmttext{weaver}}% Header
+  {\ifodd\value{r3b}%
+    Today is a good day to dye.
+  \else%
+    If you end up in one of those deep tombs, then I don't approve,
+    but still, you could write `buy \marketWeaver's rope' on the wall so other grave-robbers know it's good quality, yea?
+  \fi}% Quote
     \textbf{Clothing} & \textbf{Weight} & \textbf{Cost} \\\hline
-
-    \marketItem[cp]{ \Glsentrytext{dawnDolly} }{2}{10}
-
-    \marketItem[cp]{ Itchy clothes }{1}{30}
-
+    \ifnum\value{r12}>7
+      \marketItem[cp]{ Itchy clothes }{1}{30}
+    \fi
     \ifnum\value{r12}>8
       \marketItem{Orange Travelling Robes}{0}{20}
       \rareMarketItem[8]{Red Travelling Robes}{0}{94}%
@@ -798,6 +803,7 @@
     \rareMarketItem[12]{Raksilk Dress}{0}{62}%
     \ifnumcomp{\value{temperature}}{>}{0}{%
       \marketItem[cp]{Travellers clothes}{0}{60}
+      \marketItem[cp]{ \Glsentrytext{dawnDolly} }{2}{10}
     }{%
       \marketItem[cp]{Warm clothes}{1}{90}
     }%
