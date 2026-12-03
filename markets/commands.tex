@@ -663,13 +663,18 @@
   \begin{markettable}[\glsentrysymbol{wrecan}]% Symbol
   {Lcccc}% Table
   {At \composeHumanName\ the Smith's}% Header
-  {\ifodd\value{r4b}%
-      I mostly make armour for humans, but if you need anything else, just give me a couple of days and I can make adjustments.
-    \else%
+  {\ifcase\value{r0t3}%
+      I mostly make armour for humans, but if you need anything else, just give me a couple of days and I can make adjustments, no charge.
+    \or%
       What's it today?
       Some horseshoes?
       Ha!  Just kidding\ldots
       We like to have fun here.
+    \else%
+      Want to show someone you loved them?
+      Drop a stone where they died.
+      They weigh half as much as you do, so it's a good deed.
+      \mkPrice[cp]{8} each.
     \fi}% Quote
     \textbf{Armour} & \textbf{\Glsentrytext{dr}} & \textbf{\glsentrytext{covering}} & \textbf{Weight} & \textbf{Cost} \\\hline
     \ifnum\value{r12}>8
